@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "mending-qc"
-version = "1.0.0"
+version = "1.1.0"
 description = "Zero-dependency Broadcast Audio (EBU R128, ATSC A/85, True Peak, Phone Mono-Fold, 50/60 Hz Hum) & BT.709 Video Delivery QC CLI."
 readme = "README.md"
 license = { text = "MIT" }
