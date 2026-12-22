@@ -1,0 +1,51 @@
+[build-system]
+requires = ["hatchling>=1.24"]
+build-backend = "hatchling.build"
+
+[project]
+name = "mending-qc"
+version = "1.0.0"
+description = "Zero-dependency Broadcast Audio (EBU R128, ATSC A/85, True Peak, Phone Mono-Fold, 50/60 Hz Hum) & BT.709 Video Delivery QC CLI."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+authors = [{ name = "Mending Sounds (METAG.AI)", email = "support@metag-ai.com" }]
+keywords = [
+  "ffmpeg",
+  "ebu-r128",
+  "atsc-a85",
+  "loudness",
+  "true-peak",
+  "mono-compatibility",
+  "broadcast-audio",
+  "post-production",
+  "ai-video",
+  "mcp",
+]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "Intended Audience :: End Users/Desktop",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Multimedia :: Sound/Audio :: Analysis",
+  "Topic :: Multimedia :: Video",
+]
+dependencies = []
+
+[project.scripts]
+mending-qc = "mending_qc.cli:main"
+
+[project.urls]
+Homepage = "https://metag-ai.com/"
+Repository = "https://github.com/metagai/mending-qc"
+Documentation = "https://metag-ai.com/solutions/mcp-audio-post-agents/"
+"MCP Server" = "https://metag-ai.com/fengsheng/mcp"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/mending_qc"]
